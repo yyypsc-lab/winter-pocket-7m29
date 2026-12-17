@@ -1,4 +1,4 @@
-const version='winter-0dedb03bef94',base=self.registration.scope
+const version='winter-0dedb03bef94390878',base=self.registration.scope
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const c=await caches.open(version)
  await c.add(base)
